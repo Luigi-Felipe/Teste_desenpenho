@@ -1,11 +1,11 @@
 import psutil
 import os
-import time
+import time                                                                          #VERSION 1.0
 
 def mostrar_desempenho():
     try:
         while True:
-                                                               # Limpa o terminal (cls para Windows, clear para Linux/Mac)
+                                                            
             os.system('cls' if os.name == 'nt' else 'clear')
             
             print("=== MONITOR DE SISTEMA PYTHON ===")
